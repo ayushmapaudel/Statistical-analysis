@@ -21,14 +21,12 @@ Purpose	Compare the mean of a continuous variable between two groups.
 Example Question	Is the Mean Billing Amount significantly different for Male vs. Female patients?
 Variables	Continuous (Billing_Amount) vs. Categorical (2 Levels: Gender).
 
-Export to Sheets
 2. One-Way Analysis of Variance (ANOVA) (Comparing 3+ Group Means)
 Feature	Description
 Purpose	Compare the mean of a continuous variable across three or more groups.
 Example Question	Is the Mean Billing Amount significantly different across the four types of Medical Conditions?
 Variables	Continuous (Billing_Amount) vs. Categorical (3+ Levels: Medical_Condition).
 
-Export to Sheets
 3. Chi-Square Test of Independence (Association between Categorical Variables)
 Feature	Description
 Purpose	Determine if there is a statistically significant association between two categorical variables.
